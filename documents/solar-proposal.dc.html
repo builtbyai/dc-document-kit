@@ -1,0 +1,752 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="../runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Northstar Studio × Northwind Solar — CRM Build Checklist &amp; Proposal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+  body{margin:0;background:#FFFFFF;color:#010004;font-family:"Space Grotesk","Segoe UI",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased;scroll-behavior:smooth;}
+  a{color:#12295E;text-decoration:none;}
+  a:hover{color:#E0CA22;}
+  ::selection{background:rgba(224,202,34,0.35);}
+  summary::-webkit-details-marker{display:none;}
+  @keyframes logoIn{0%{opacity:0;transform:scale(0.55) translateY(30px);}62%{opacity:1;transform:scale(1.05) translateY(-4px);}100%{opacity:1;transform:scale(1) translateY(0);}}
+  @keyframes fadeUp{from{opacity:0;transform:translateY(18px);}to{opacity:1;transform:none;}}
+  @keyframes haloPulse{0%,100%{opacity:0.45;transform:scale(1);}50%{opacity:0.9;transform:scale(1.12);}}
+  @keyframes raySpin{from{transform:rotate(0deg);}to{transform:rotate(360deg);}}
+  @keyframes floatY{0%,100%{transform:rotateX(56deg) rotateZ(-45deg) translateZ(0);}50%{transform:rotateX(56deg) rotateZ(-45deg) translateZ(14px);}}
+</style>
+</helmet>
+
+<!-- TOPBAR -->
+<div style="border-bottom:1px solid #E8E8EC;background:#FFFFFF;position:relative;z-index:5;">
+  <div style="max-width:1120px;margin:0 auto;padding:0 24px;height:60px;display:flex;align-items:center;justify-content:space-between;gap:16px;">
+    <div style="display:flex;align-items:center;gap:10px;">
+      <span style="font-weight:800;letter-spacing:-0.02em;font-size:18px;color:#12295E;">Northwind Solar</span>
+      <span style="color:#9AA0AE;font-weight:400;">×</span>
+      <span style="font-weight:700;letter-spacing:-0.01em;font-size:16px;color:#010004;">Northstar <span style="color:#12295E;">Systems</span></span>
+    </div>
+    <div style="font-family:ui-monospace,Consolas,monospace;font-size:11px;letter-spacing:0.12em;text-transform:uppercase;color:#9AA0AE;">CRM Build Checklist · Proposal</div>
+  </div>
+</div>
+
+<!-- HERO -->
+<section data-screen-label="Hero" style="background:#0C1B3F;color:#fff;overflow:hidden;position:relative;">
+  <div style="display:flex;align-items:center;justify-content:center;width:100%;background:#0C1B3F;">
+    <video autoPlay="{{ true }}" muted="{{ true }}" loop="{{ true }}" playsInline="{{ true }}" preload="auto" style="display:block;width:100%;height:auto;max-height:min(86vh,900px);object-fit:contain;"></video>
+  </div>
+  <div style="max-width:1120px;margin:0 auto;padding:28px 24px 48px;position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;">
+
+    <p style="animation:fadeUp 0.7s ease-out 0.2s both;margin:0;font-size:clamp(16px,2vw,18px);color:#B8C2DB;max-width:56ch;line-height:1.6;">From scattered conversations, invoices, and documents into one branded system for residential roofing, commercial roofing, solar, client portals, material workflows, and reporting.</p>
+    <div style="animation:fadeUp 0.7s ease-out 0.92s both;display:flex;flex-wrap:wrap;gap:10px;margin-top:26px;justify-content:center;">
+      <div style="display:flex;align-items:baseline;gap:8px;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.14);border-radius:10px;padding:9px 14px;"><b style="font-size:20px;color:#E0CA22;">25</b><span style="font-size:13px;color:#B8C2DB;">build sections</span></div>
+      <div style="display:flex;align-items:baseline;gap:8px;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.14);border-radius:10px;padding:9px 14px;"><b style="font-size:20px;color:#E0CA22;">260+</b><span style="font-size:13px;color:#B8C2DB;">setup checkpoints</span></div>
+      <div style="display:flex;align-items:baseline;gap:8px;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.14);border-radius:10px;padding:9px 14px;"><b style="font-size:20px;color:#E0CA22;">$2,500</b><span style="font-size:13px;color:#B8C2DB;">base · add-ons build up</span></div>
+    </div>
+
+    <div style="display:flex;flex-wrap:wrap;gap:10px;justify-content:center;animation:fadeUp 0.7s ease-out 1.15s both;margin-top:26px;">
+      <a href="#delivery" style="color:#fff;border:1px solid rgba(224,202,34,0.4);background:rgba(224,202,34,0.1);padding:9px 16px;border-radius:100px;font-size:13px;">Delivery Checklist</a>
+      <a href="#needs" style="color:#fff;border:1px solid rgba(224,202,34,0.4);background:rgba(224,202,34,0.1);padding:9px 16px;border-radius:100px;font-size:13px;">What Northwind Provides</a>
+      <a href="#package" style="color:#fff;border:1px solid rgba(224,202,34,0.4);background:rgba(224,202,34,0.1);padding:9px 16px;border-radius:100px;font-size:13px;">Build Your Package</a>
+      <a href="#payment" style="color:#fff;border:1px solid rgba(224,202,34,0.4);background:rgba(224,202,34,0.1);padding:9px 16px;border-radius:100px;font-size:13px;">Payment Plan</a>
+      <a href="#timeline" style="color:#fff;border:1px solid rgba(224,202,34,0.4);background:rgba(224,202,34,0.1);padding:9px 16px;border-radius:100px;font-size:13px;">Launch Timeline</a>
+    </div>
+  </div>
+</section>
+
+<!-- DELIVERY CHECKLIST -->
+<section id="delivery" data-screen-label="Delivery Checklist" style="padding:72px 0 56px;">
+  <div style="max-width:1120px;margin:0 auto;padding:0 24px;">
+    <div style="font-family:ui-monospace,Consolas,monospace;font-size:11px;letter-spacing:0.22em;text-transform:uppercase;color:#12295E;font-weight:600;">Northstar Studio deliverables</div>
+    <h2 style="margin:10px 0 8px;font-size:clamp(26px,3.4vw,34px);font-weight:700;letter-spacing:-0.02em;color:#010004;">Full CRM / Roofing / Commercial checklist</h2>
+    <p style="margin:0 0 18px;color:#4A4E5C;font-size:17px;max-width:60ch;">The complete build list — start with the essentials, then expand into commercial roofing, supplier integrations, and full white-label infrastructure. Tap a section to open it; tap items to check them off. Progress saves automatically.</p>
+    <div style="display:inline-flex;align-items:center;gap:10px;background:#FFFCEB;border:1px solid #E0CA22;border-radius:100px;padding:8px 18px;font-size:14px;font-weight:600;color:#14131C;margin-bottom:20px;">{{ progressLine }}</div>
+
+    <div style="display:flex;flex-direction:column;gap:8px;">
+      <sc-for list="{{ sections }}" as="sec" hint-placeholder-count="8">
+        <details style="background:#FAFAFB;border:1px solid #E8E8EC;border-radius:14px;overflow:hidden;">
+          <summary style="display:flex;align-items:center;justify-content:space-between;gap:14px;cursor:pointer;user-select:none;padding:16px 20px;list-style:none;">
+            <span style="font-weight:600;font-size:16px;color:#010004;">{{ sec.title }}</span>
+            <span style="{{ sec.badgeStyle }}">{{ sec.count }}</span>
+          </summary>
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:6px;padding:4px 14px 14px;">
+            <sc-for list="{{ sec.items }}" as="it">
+              <span onClick="{{ it.toggle }}" style="{{ it.rowStyle }}" style-hover="border-color:#12295E;">
+                <i style="{{ it.boxStyle }}">{{ it.mark }}</i>
+                <span style="flex:1;">{{ it.label }}</span>
+              </span>
+            </sc-for>
+          </div>
+        </details>
+      </sc-for>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT Northwind PROVIDES -->
+<section id="needs" data-screen-label="Client Intake" style="padding:0 0 72px;">
+  <div style="max-width:1120px;margin:0 auto;padding:0 24px;">
+    <div style="font-family:ui-monospace,Consolas,monospace;font-size:11px;letter-spacing:0.22em;text-transform:uppercase;color:#12295E;font-weight:600;">Client intake · optional</div>
+    <h2 style="margin:10px 0 8px;font-size:clamp(26px,3.4vw,34px);font-weight:700;letter-spacing:-0.02em;color:#010004;">What Northwind may need to provide</h2>
+    <p style="margin:0 0 20px;color:#4A4E5C;font-size:17px;max-width:58ch;">These items cut build time and prevent rework. Tap to check off what you can send — the build starts with the down payment either way. <b>{{ needsLine }}</b></p>
+
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:10px;">
+      <sc-for list="{{ needGroups }}" as="g" hint-placeholder-count="4">
+        <div style="background:#F5F6F9;border:1px solid #E8E8EC;border-radius:16px;padding:20px;">
+          <div style="font-family:ui-monospace,Consolas,monospace;font-size:10px;letter-spacing:0.12em;text-transform:uppercase;color:#12295E;font-weight:600;margin-bottom:12px;">{{ g.title }}</div>
+          <div style="display:flex;flex-direction:column;gap:6px;">
+            <sc-for list="{{ g.items }}" as="n">
+              <span onClick="{{ n.toggle }}" style="{{ n.rowStyle }}" style-hover="border-color:#12295E;">
+                <i style="{{ n.boxStyle }}">{{ n.mark }}</i>
+                <span style="flex:1;">{{ n.label }}</span>
+              </span>
+            </sc-for>
+          </div>
+        </div>
+      </sc-for>
+    </div>
+
+    <div style="margin-top:14px;background:#FFFCEB;border:1px solid #E0CA22;border-radius:14px;padding:16px 20px;font-size:14px;color:#14131C;line-height:1.55;"><b>Important:</b> Northstar Studio builds the software workflow, templates, and operational structure. Final contracts, NDAs, payment terms, and legal documents should be reviewed by Northwind's attorney or a licensed professional before being used as final legal paperwork.</div>
+  </div>
+</section>
+
+<!-- BUILD YOUR PACKAGE -->
+<section id="package" data-screen-label="Build Your Package" style="padding:0 0 72px;">
+  <div style="max-width:1120px;margin:0 auto;padding:0 24px;">
+    <div style="font-family:ui-monospace,Consolas,monospace;font-size:11px;letter-spacing:0.22em;text-transform:uppercase;color:#12295E;font-weight:600;">Tap what you want</div>
+    <h2 style="margin:10px 0 8px;font-size:clamp(26px,3.4vw,34px);font-weight:700;letter-spacing:-0.02em;color:#010004;">Build your package</h2>
+    <p style="margin:0 0 26px;color:#4A4E5C;font-size:17px;max-width:56ch;">The $2,500 White Label is the base. Tap any add-on to include it — the total and payment plan update live.</p>
+
+    <div style="background:linear-gradient(180deg,#0C1B3F,#12295E);border-radius:16px;padding:22px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:12px;">
+      <div>
+        <div style="font-family:ui-monospace,Consolas,monospace;font-size:10px;letter-spacing:0.12em;text-transform:uppercase;color:#E0CA22;">Base · always included</div>
+        <div style="font-weight:700;font-size:19px;color:#fff;margin-top:4px;">White Label — Website + Branded CRM + Client Portal</div>
+        <div style="font-size:14px;color:#B8C2DB;margin-top:2px;">Brand theme, core CRM records, pipelines, documents with token swapping, portal, users, and the 48-hour launch path.</div>
+      </div>
+      <div style="font-size:28px;font-weight:700;color:#E0CA22;white-space:nowrap;">$2,500</div>
+    </div>
+
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:10px;">
+      <sc-for list="{{ addonItems }}" as="a" hint-placeholder-count="6">
+        <div onClick="{{ a.toggle }}" style="{{ a.cardStyle }}" style-hover="transform:translateY(-2px);">
+          <div style="{{ a.dotStyle }}">{{ a.mark }}</div>
+          <div style="flex:1;">
+            <div style="font-weight:600;font-size:15.5px;color:#010004;">{{ a.name }}</div>
+            <div style="font-size:13.5px;color:#4A4E5C;line-height:1.45;margin-top:2px;">{{ a.desc }}</div>
+          </div>
+          <div style="{{ a.priceStyle }}">{{ a.priceFmt }}</div>
+        </div>
+      </sc-for>
+    </div>
+
+    <div style="margin-top:16px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;background:#FAFAFB;border:1px solid #E8E8EC;border-radius:16px;padding:18px 24px;">
+      <div style="font-size:15px;color:#4A4E5C;">{{ summaryLine }}</div>
+      <div style="display:flex;align-items:center;gap:14px;">
+        <div style="font-size:32px;font-weight:700;color:#12295E;">{{ totalFmt }}</div>
+        <a href="#payment" style="background:#E0CA22;color:#010004;font-weight:700;font-size:14px;padding:12px 20px;border-radius:100px;display:inline-block;" style-hover="background:#F0DB4A;">See the payment plan ↓</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PAYMENT PLAN -->
+<section id="payment" data-screen-label="Payment Plan" style="background:linear-gradient(180deg,#0C1B3F 0%,#12295E 100%);color:#fff;overflow:hidden;position:relative;">
+  <div style="position:absolute;inset:0;background:radial-gradient(60% 70% at 15% 0%,rgba(224,202,34,0.12),transparent 55%);pointer-events:none;"></div>
+  <div style="max-width:1120px;margin:0 auto;padding:72px 24px;position:relative;">
+    <div style="font-family:ui-monospace,Consolas,monospace;font-size:11px;letter-spacing:0.22em;text-transform:uppercase;color:#E0CA22;font-weight:600;">{{ planKicker }}</div>
+    <h2 style="margin:10px 0 8px;font-size:clamp(26px,3.4vw,34px);font-weight:700;letter-spacing:-0.02em;">The payment plan</h2>
+    <p style="margin:0 0 34px;color:#B8C2DB;font-size:16px;max-width:54ch;line-height:1.6;">Down payment cleared before development begins — it starts the 48-hour clock. Numbers update with the add-ons picked above.</p>
+
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;">
+
+      <div style="background:rgba(224,202,34,0.1);border:1px solid rgba(224,202,34,0.55);border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:6px;">
+        <span style="font-family:ui-monospace,Consolas,monospace;font-size:10px;letter-spacing:0.12em;text-transform:uppercase;color:#E0CA22;">Payment 1 · Down payment</span>
+        <div style="font-size:30px;font-weight:700;color:#E0CA22;">{{ downFmt }}</div>
+        <div style="font-size:14px;color:#D7DEF0;line-height:1.5;">Due to start. Locks the build slot — website + branded CRM preview delivered within 48 hours.</div>
+      </div>
+
+      <div style="background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.16);border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:6px;">
+        <span style="font-family:ui-monospace,Consolas,monospace;font-size:10px;letter-spacing:0.12em;text-transform:uppercase;color:#8FA0C4;">Payment 2 · At delivery</span>
+        <div style="font-size:30px;font-weight:700;color:#fff;">{{ deliveryFmt }}</div>
+        <div style="font-size:14px;color:#B8C2DB;line-height:1.5;">Due when you're logged in — site live, CRM branded, portal links working.</div>
+      </div>
+
+      <div style="background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.16);border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:6px;">
+        <span style="font-family:ui-monospace,Consolas,monospace;font-size:10px;letter-spacing:0.12em;text-transform:uppercase;color:#8FA0C4;">Payment 3 · Day 14</span>
+        <div style="font-size:30px;font-weight:700;color:#fff;">{{ finalFmt }}</div>
+        <div style="font-size:14px;color:#B8C2DB;line-height:1.5;">Final balance after two weeks of use, tweaks included. Final payment clears before full production handoff.</div>
+      </div>
+
+    </div>
+
+    <div style="margin-top:14px;display:flex;align-items:center;gap:14px;flex-wrap:wrap;background:rgba(255,255,255,0.05);border:1px dashed rgba(255,255,255,0.25);border-radius:14px;padding:16px 20px;">
+      <div style="font-size:22px;font-weight:700;color:#E0CA22;">$150+<span style="font-size:13px;color:#8FA0C4;font-weight:400;">/mo</span></div>
+      <div style="font-size:14px;color:#B8C2DB;line-height:1.5;">Hosting, API keys, maintenance &amp; light support, starting month 2. Scales with users and integrations (SMS, email, supplier APIs billed at cost). Cancel anytime.</div>
+    </div>
+  </div>
+</section>
+
+<!-- TIMELINE -->
+<section id="timeline" data-screen-label="Launch Timeline" style="padding:72px 0 0;">
+  <div style="max-width:1120px;margin:0 auto;padding:0 24px;">
+    <div style="font-family:ui-monospace,Consolas,monospace;font-size:11px;letter-spacing:0.22em;text-transform:uppercase;color:#12295E;font-weight:600;">Execution plan</div>
+    <h2 style="margin:10px 0 30px;font-size:clamp(26px,3.4vw,34px);font-weight:700;letter-spacing:-0.02em;color:#010004;">Recommended launch timeline</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;">
+
+      <div style="background:#FAFAFB;border:1px solid #E8E8EC;border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:8px;">
+        <div style="width:34px;height:34px;border-radius:50%;background:#E0CA22;color:#010004;display:flex;align-items:center;justify-content:center;font-weight:700;">1</div>
+        <div style="font-weight:600;font-size:16px;color:#010004;">Kickoff + Payment</div>
+        <div style="font-size:13.5px;color:#4A4E5C;line-height:1.5;">Down payment, logo, company info, users, domain, service list, current docs, priority workflows.</div>
+      </div>
+
+      <div style="background:#FAFAFB;border:1px solid #E8E8EC;border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:8px;">
+        <div style="width:34px;height:34px;border-radius:50%;background:#E0CA22;color:#010004;display:flex;align-items:center;justify-content:center;font-weight:700;">2</div>
+        <div style="font-weight:600;font-size:16px;color:#010004;">Brand + Core CRM</div>
+        <div style="font-size:13.5px;color:#4A4E5C;line-height:1.5;">Theme applied, records built, pipeline, portal, invoices, documents, first sample jobs.</div>
+      </div>
+
+      <div style="background:#FAFAFB;border:1px solid #E8E8EC;border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:8px;">
+        <div style="width:34px;height:34px;border-radius:50%;background:#E0CA22;color:#010004;display:flex;align-items:center;justify-content:center;font-weight:700;">3</div>
+        <div style="font-weight:600;font-size:16px;color:#010004;">Roofing Workflows</div>
+        <div style="font-size:13.5px;color:#4A4E5C;line-height:1.5;">Residential, commercial, solar, insurance, inspection, material, PM, and reporting workflows.</div>
+      </div>
+
+      <div style="background:#FAFAFB;border:1px solid #E8E8EC;border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:8px;">
+        <div style="width:34px;height:34px;border-radius:50%;background:#E0CA22;color:#010004;display:flex;align-items:center;justify-content:center;font-weight:700;">4</div>
+        <div style="font-weight:600;font-size:16px;color:#010004;">Preview + Handoff</div>
+        <div style="font-size:13.5px;color:#4A4E5C;line-height:1.5;">Review, revise, test, train users, collect final payment, launch with support plan.</div>
+      </div>
+
+    </div>
+    <div style="margin-top:14px;background:#FFFCEB;border:1px solid #E0CA22;border-radius:14px;padding:16px 20px;font-size:14px;color:#14131C;line-height:1.55;"><b>Fast-start path:</b> with logo, company info, users, domain, and payment ready, Northstar Studio produces a branded CRM + website preview quickly, then continues deeper commercial roofing workflows as Phase 2.</div>
+  </div>
+</section>
+
+<!-- CLOSE -->
+<section data-screen-label="Close" style="padding:56px 0 0;">
+  <div style="max-width:1120px;margin:0 auto;padding:0 24px;">
+    <div style="color: #fff; border-radius: 20px; padding: clamp(30px,4vw,44px); text-align: center; position: relative; overflow: hidden; background-color: #14213A">
+      <div style="position:absolute;inset:0;background:radial-gradient(50% 80% at 50% 0%,rgba(224,202,34,0.16),transparent 60%);"></div>
+      <div style="position:relative;font-size:clamp(22px,3.2vw,32px);font-weight:700;letter-spacing:-0.02em;line-height:1.2;text-wrap:balance;">"The money is in the field — <span style="color:#E0CA22;">the system runs itself.</span>"</div>
+      <div style="position:relative;margin-top:14px;color:#B8C2DB;font-size:16px;">Send the down payment, keep selling. In 48 hours Northwind has a website, a CRM, and a customer portal.</div>
+    </div>
+  </div>
+</section>
+
+<footer style="padding:36px 0 48px;">
+  <div style="max-width:1120px;margin:0 auto;padding:0 24px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;">
+    <span style="font-weight:800;letter-spacing:-0.02em;font-size:18px;color:#12295E;">Northwind Solar</span>
+    <div style="font-family:ui-monospace,Consolas,monospace;font-size:11px;letter-spacing:0.08em;color:#9AA0AE;text-transform:uppercase;">Northstar Studio · Prepared for Northwind Solar · #010004 · #12295E · #E0CA22 · #14131C</div>
+  </div>
+</footer>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = { checks: {}, needs: {}, selected: {} };
+
+  STORE_KEY = 'northwind-proposal-state-v1';
+
+  ADDONS = [
+    { key: 'commercial', name: 'Commercial roofing operating setup', desc: 'TPO/EPDM section tracking, RFP/bid tracker, commercial inspections, maintenance agreements, closeout packages.', price: 500 },
+    { key: 'insurance', name: 'Insurance restoration & supplements', desc: 'Claim tracking, adjuster workflows, photo evidence checklists, supplement review, depreciation recovery.', price: 400 },
+    { key: 'summit', name: 'Summit Supply ordering', desc: 'Product lookup, live pricing, order placement, branch selection, delivery tracking, invoice sync.', price: 750 },
+    { key: 'suppliers', name: 'More supplier integrations', desc: 'Other national suppliers hooked into the same ordering workflow.', price: 500 },
+    { key: 'reports', name: 'Dashboards & reporting pack', desc: 'Owner, residential, commercial, solar, and claim dashboards plus PM scorecards and follow-up reports.', price: 350 },
+    { key: 'lender', name: 'Hard-money / lender doc package', desc: 'Financing-ready paperwork for flips and commercial loans.', price: 300 },
+  ];
+
+  DATA = [
+    { t: '1. Brand, Identity & Company Setup', items: [
+      'Finalize public company name as Northwind Solar, Northwind Roofing, or Northwind Solar & Roofing depending on market positioning.',
+      'Apply Northwind Solar logo across CRM header, login screen, dashboard, client portal, proposal cover pages, invoices, and email templates.',
+      'Build brand theme using Black #010004, Twilight Indigo #12295E, Golden Glow #E0CA22, Shadow Grey #14131C, White #FFFFFF.',
+      'Create light and dark document styles so proposals are readable for homeowners, commercial owners, churches, and property managers.',
+      'Create company profile record with phone, email, address, website, service area, license/insurance details, and preferred signature block.',
+      'Set up reusable footer language for proposals, invoices, warranties, inspection reports, and client portal pages.',
+      'Create brand-safe upload folders for logos, photos, social graphics, contracts, templates, and training docs.',
+      'Configure service categories: residential roofing, commercial roofing, solar, gutters, emergency repairs, coatings, maintenance, insurance restoration.',
+      'Create branded customer-facing language so the system sounds like Northwind, not generic software.',
+      'Create Northstar Studio implementation record so scope, payment status, setup tasks, and handoff items are tracked clearly.' ] },
+    { t: '2. Domain, Website & Online Presence', items: [
+      'Register or connect domain for Northwind Solar / Northwind Roofing.',
+      'Configure DNS, SSL, Cloudflare protection, and branded subdomains for CRM and client portal if needed.',
+      'Create a simple website with homepage, services, commercial roofing page, residential roofing page, solar page, contact form, and credibility section.',
+      'Add call-to-action buttons for free roof inspection, commercial roof assessment, solar consultation, and customer portal login.',
+      'Add lead capture forms that send directly into the CRM pipeline.',
+      'Create a service-area section for your metro area and surrounding storm markets, and future commercial expansion territories.',
+      'Add Google Business Profile link, social links, website analytics, and conversion tracking if available.',
+      'Add trust markers: insured, local, storm-restoration capable, commercial-ready, project documentation focused.',
+      'Add testimonial and project gallery placeholders for future work.',
+      'Create a private internal admin page or quick link directory for CRM, portal, forms, templates, and onboarding docs.' ] },
+    { t: '3. CRM Core Records', items: [
+      'Set up Leads table for prospects, storm leads, referrals, web form submissions, and imported lists.',
+      'Set up Contacts table for homeowners, property owners, facility managers, pastors, office admins, tenants, adjusters, agents, suppliers, and subcontractors.',
+      'Set up Companies / Organizations table for churches, property management companies, commercial building owners, HOAs, GCs, suppliers, and lenders.',
+      'Set up Properties table with address, owner, roof type, building type, storm history, notes, photos, measurements, and portal link.',
+      'Set up Deals / Opportunities table for sales pipeline tracking.',
+      'Set up Projects table for signed jobs, production jobs, commercial jobs, solar jobs, and service calls.',
+      'Set up Invoices table with status, amount, deposit, balance, due dates, payment notes, and customer portal visibility.',
+      'Set up Documents table for proposals, contracts, NDAs, onboarding, inspections, reports, supplements, and material orders.',
+      'Set up Tasks table for follow-ups, calls, texts, emails, inspections, adjuster meetings, bids, production tasks, and collections.',
+      'Set up Activity Timeline so every lead, property, contact, and project has a visible history.' ] },
+    { t: '4. Pipeline Structure', items: [
+      'Create pipeline stages: New Lead, Contacted, Appointment Set, Inspected, Estimate Needed, Proposal Sent, Follow-Up, Contracted, Materials Ordered, Scheduled, In Production, Completed, Invoiced, Paid, Lost, On Hold.',
+      'Add residential roofing pipeline view.',
+      'Add commercial roofing pipeline view.',
+      'Add solar pipeline view.',
+      'Add insurance claim pipeline view.',
+      'Add service / repair pipeline view.',
+      'Add church / organization jobs pipeline view for community projects and special invoices.',
+      'Add status colors and priority flags for hot, warm, cold, urgent, waiting on customer, waiting on insurance, waiting on materials, and needs review.',
+      'Add owner assignment so each lead has a responsible rep or PM.',
+      'Add next-step required field so no deal sits idle without a follow-up action.' ] },
+    { t: '5. Residential Roofing Workflow', items: [
+      'Create inspection intake checklist for homeowner leads.',
+      'Capture roof age, leak status, storm date, insurance carrier, claim status, deductible, and urgency.',
+      'Store photos by elevation, slope, accessory, interior damage, attic damage, gutters, fence, window screens, and collateral damage.',
+      'Create storm damage inspection report template.',
+      'Create homeowner estimate workflow.',
+      'Create insurance claim support workflow: claim filed, adjuster assigned, adjuster appointment, adjuster report received, supplement needed, approval received.',
+      'Add measurement fields: total roof area, pitched area, flat area, facets, predominant pitch, eaves, rakes, valleys, hips, ridges, flashing, transitions, parapets, and waste factor.',
+      'Add material calculator for shingles, starter, ridge, underlayment, ice and water, drip edge, vents, pipe jacks, nails, and accessories.',
+      'Create roof replacement production checklist.',
+      'Create closeout checklist with final photos, invoice, warranty, certificate of completion, depreciation request, and customer review request.' ] },
+    { t: '6. Commercial Roofing Workflow', items: [
+      'Create commercial property profile with building name, owner entity, site contact, facility manager, tenant contact, gate/access notes, and roof access instructions.',
+      'Track roof system type: TPO, PVC, EPDM, modified bitumen, built-up roof, metal roof, coatings, shingles, tile, or mixed system.',
+      'Track commercial roof sections by area, membrane type, age, warranty status, slope, drainage, penetrations, and deficiency notes.',
+      'Create commercial inspection checklist for ponding water, seams, punctures, flashing, drains, scuppers, curbs, RTUs, skylights, parapets, coping, edge metal, and membrane condition.',
+      'Create RFP / bid package tracker for commercial opportunities.',
+      'Track bid due date, walkthrough date, addenda, scope questions, required insurance, bond requirements, and submission status.',
+      'Create commercial estimate checklist with labor, materials, equipment, tear-off, disposal, safety, staging, crane/lift needs, access restrictions, and warranty options.',
+      'Create maintenance agreement workflow for recurring commercial inspections.',
+      'Create leak service ticket workflow for facility managers.',
+      'Create commercial closeout package: before/after photos, warranty docs, invoice, maintenance recommendations, and owner handoff report.' ] },
+    { t: '7. Solar Workflow', items: [
+      'Create solar lead intake form with utility provider, monthly bill, roof age, shading concerns, financing preference, and project goal.',
+      'Track solar eligibility notes tied to roof condition and remaining roof life.',
+      'Create roof + solar coordination workflow so roof work is addressed before solar installation when needed.',
+      'Store utility bill uploads and customer authorization documents.',
+      'Track design package, proposal, financing, permit, install, inspection, PTO, and closeout stages.',
+      'Create solar proposal document shell with savings explanation, system summary, and next steps.',
+      'Create handoff checklist between roofing and solar teams.',
+      'Add solar follow-up reminders for quotes, financing status, permit status, and customer decisions.',
+      'Track battery add-ons, panel count, inverter type, system size, and financing notes.',
+      'Connect solar contacts to roofing records when both services are part of the same opportunity.' ] },
+    { t: '8. Insurance Restoration & Supplement Support', items: [
+      'Track insurance carrier, claim number, policyholder, date of loss, adjuster name, adjuster phone/email, deductible, and mortgage company.',
+      'Create adjuster meeting checklist.',
+      'Create photo documentation checklist for hail, wind, soft metals, gutters, vents, interior leaks, decking, code items, and collateral damage.',
+      'Create supplement review checklist for missing line items, quantities, accessories, steep/high charges, code requirements, and detached structures.',
+      'Create Xactimate / estimate upload field for original estimate and supplement revisions.',
+      'Create line-item notes section for justification and evidence references.',
+      'Create depreciation recovery checklist after work completion.',
+      'Create customer insurance status updates inside the portal.',
+      'Track approvals, partial approvals, denials, reinspection requests, and appraisal/legal referral flags.',
+      'Create restoration communication templates that stay direct, documented, and evidence-based.' ] },
+    { t: '9. Inspection, Photos & Evidence', items: [
+      'Create photo upload categories for roof slopes, close-ups, elevations, interior, attic, accessories, collateral, before/after, and final closeout.',
+      'Create AI-assisted photo tagging workflow for hail hits, wind creases, granule loss, mechanical damage, soft metal dents, leaks, and material defects.',
+      'Create inspection report generator using selected photos.',
+      'Add notes for date, inspector, weather, roof access, safety concerns, and inspection limitations.',
+      'Create commercial inspection map by roof section and deficiency type.',
+      'Create punch list photo workflow for production corrections.',
+      'Create before/after comparison section for customer-facing reports.',
+      'Create media naming convention so uploaded files turn into searchable tags.',
+      'Create evidence checklist before sending anything to insurance or commercial owners.',
+      'Create export-ready inspection package for email, PDF, or portal delivery.' ] },
+    { t: '10. Estimates, Invoices & Payments', items: [
+      'Create residential roofing estimate template.',
+      'Create commercial roofing estimate template.',
+      'Create solar estimate template.',
+      'Create church/community job invoice template.',
+      'Create deposit invoice workflow.',
+      'Create progress payment workflow for commercial jobs.',
+      'Create final invoice workflow with remaining balance and due date.',
+      'Track amount sold, amount collected, remaining balance, supplements pending, and change orders.',
+      'Create payment plan fields for down payment, milestone payments, final payment, and monthly software/service fees.',
+      'Add pay-now link support if Stripe, Square, QuickBooks, or another processor is connected later.' ] },
+    { t: '11. Document Automation', items: [
+      'Create token-swapping system for customer name, company name, property address, phone, email, project scope, price, dates, and rep name.',
+      'Create NDA template for new PMs or subcontractors.',
+      'Create PM onboarding document.',
+      'Create subcontractor onboarding packet.',
+      'Create customer authorization form.',
+      'Create roof inspection report template.',
+      'Create commercial roof assessment report template.',
+      'Create material order template.',
+      'Create change order template.',
+      'Create warranty handoff template.',
+      'Create certificate of completion template.',
+      'Create customer email templates for estimate sent, appointment confirmation, claim next steps, production schedule, payment due, and closeout.',
+      'Create internal SOP documents for sales reps, PMs, admins, and production handoff.',
+      'Create template library so documents never need to be pasted into GPT manually again.',
+      'Create PDF/HTML output style that matches Northwind branding.',
+      'Create training notes for editing templates without breaking token fields.' ] },
+    { t: '12. Client Portal', items: [
+      'Create homeowner portal view with job status, documents, invoices, photos, and next steps.',
+      'Create commercial owner portal view with building profile, roof sections, reports, proposals, invoices, and closeout docs.',
+      'Create customer-facing status milestones: inspection scheduled, report ready, proposal sent, approved, materials ordered, scheduled, in production, complete, paid.',
+      'Add customer upload area for insurance docs, utility bills, signed paperwork, and photos.',
+      'Add visible balance, paid amount, and remaining amount.',
+      'Add approval buttons or approval status placeholders for proposals and change orders.',
+      'Add portal link field that reps can text or email to customers.',
+      'Create branded portal cover card with Northwind logo and support contact.',
+      'Create internal toggle for what documents are customer-visible vs admin-only.',
+      'Create closeout package visible through the portal after job completion.' ] },
+    { t: '13. Team, Users & Permissions', items: [
+      'Create admin account for owner.',
+      'Create sales rep user role.',
+      'Create PM user role.',
+      'Create office/admin user role.',
+      'Create limited subcontractor or viewer role if needed.',
+      'Configure who can see pricing, invoices, customer data, internal notes, and admin settings.',
+      'Create user onboarding checklist and login instructions.',
+      'Create activity tracking so each rep\'s calls, notes, tasks, and pipeline moves are visible.',
+      'Create assignment rules for leads by territory, service type, or owner decision.',
+      'Create offboarding checklist for removing access when someone leaves.' ] },
+    { t: '14. PM Onboarding & Field Operations', items: [
+      'Create PM intake form for new project managers.',
+      'Create NDA and confidentiality workflow.',
+      'Create expectations document: communication, photos, safety, customer updates, production standards, and documentation.',
+      'Create field checklist for roof inspections.',
+      'Create material pickup/delivery checklist.',
+      'Create job start checklist.',
+      'Create daily progress update checklist.',
+      'Create production issue escalation workflow.',
+      'Create final walk checklist.',
+      'Create PM scorecard for jobs managed, revenue, documentation completion, callbacks, and closeout speed.' ] },
+    { t: '15. Materials, Suppliers & Summit Supply Planning', items: [
+      'Create supplier account fields for Summit Supply and other vendors.',
+      'Create material order form from project measurements and selected scope.',
+      'Create common roofing material templates for shingles, TPO, modified bitumen, metal, coatings, accessories, and solar-related roof work.',
+      'Add roof-material calculator assumptions: bundles per square, ridge per bundle, starter per bundle, felt rolls, ice and water rolls, and waste factor.',
+      'Track material quote requested, quote received, order placed, delivery scheduled, delivered, shortage, return, and backorder statuses.',
+      'Prepare future Summit Supply API mapping for product lookup, pricing lookup, order placement, branch selection, and delivery tracking.',
+      'Create delivery notes fields for gate code, roof drop, driveway access, forklift needs, and contact on site.',
+      'Create purchase order numbering system.',
+      'Create material invoice upload area.',
+      'Create supplier follow-up tasks for quote and delivery confirmation.' ] },
+    { t: '16. Scheduling, Calendar & Dispatch', items: [
+      'Create appointment scheduling workflow for inspections.',
+      'Create adjuster meeting calendar workflow.',
+      'Create commercial walkthrough calendar workflow.',
+      'Create production schedule board for crews and PMs.',
+      'Create service repair dispatch view.',
+      'Create solar consultation scheduling workflow.',
+      'Create reminder rules for follow-ups, rechecks, material delivery, and final walks.',
+      'Connect Google Calendar or Outlook Calendar if credentials are provided.',
+      'Create daily job board view for who is going where and what is needed.',
+      'Create missed appointment / reschedule workflow.' ] },
+    { t: '17. Communications', items: [
+      'Create call notes format for every lead and customer.',
+      'Create SMS/email templates for first contact, appointment confirmation, inspection recap, estimate sent, documents needed, claim next steps, and payment follow-up.',
+      'Connect Gmail or business email if access is provided.',
+      'Plan SMS/MMS integration using Telnyx, Twilio, or another provider if needed.',
+      'Create quick-send customer portal message.',
+      'Create commercial follow-up email templates for facility managers and property owners.',
+      'Create internal notes vs customer-visible notes separation.',
+      'Create referral request message after project completion.',
+      'Create collections message sequence for unpaid invoices.',
+      'Create direct, short internal communication style for users who prefer simple instructions.' ] },
+    { t: '18. Reporting & Analytics', items: [
+      'Create owner dashboard with total leads, active deals, sold jobs, open invoices, revenue, and next actions.',
+      'Create residential roofing dashboard.',
+      'Create commercial roofing dashboard.',
+      'Create solar dashboard.',
+      'Create insurance claim dashboard.',
+      'Create pipeline report by status, source, rep, territory, service type, and value.',
+      'Create production report for jobs scheduled, active, delayed, completed, and needing closeout.',
+      'Create invoice report showing paid, unpaid, overdue, and pending deposit amounts.',
+      'Create PM performance report.',
+      'Create follow-up report for leads with no next action.' ] },
+    { t: '19. Storm, Map & Territory Tools', items: [
+      'Add hail/storm event fields for storm date, city, hail size, wind event, and lead relevance.',
+      'Create territory tagging for your metro area and surrounding markets.',
+      'Create known-lead map layer if lead addresses are provided.',
+      'Create commercial target list import for churches, warehouses, retail centers, apartments, and offices.',
+      'Create storm follow-up campaign view for properties affected by recent hail or wind events.',
+      'Create map notes for distance to storm path, source, severity, and next action.',
+      'Create import format for skip-traced leads.',
+      'Create route/day planning view for canvassing or field appointments.',
+      'Create storm report document placeholder for customer-facing explanation.',
+      'Create territory ownership rules if multiple reps work different zones.' ] },
+    { t: '20. Commercial Sales & Business Development', items: [
+      'Create commercial prospect categories: churches, apartment complexes, retail centers, warehouses, offices, industrial buildings, HOAs, property managers, and GCs.',
+      'Track decision maker, influencer, gatekeeper, facility manager, property manager, and billing contact.',
+      'Track roof age, known leak history, warranty status, building count, and inspection opportunity.',
+      'Create call campaign for commercial roof assessments.',
+      'Create commercial email sequence for roof maintenance and leak prevention.',
+      'Create bid follow-up timeline for walkthrough, estimate, proposal, negotiation, and contract.',
+      'Track required vendor packet items: W-9, COI, safety docs, references, and insurance requirements.',
+      'Create recurring maintenance proposal workflow.',
+      'Create annual inspection reminder workflow.',
+      'Create commercial account management view for repeat work and portfolio relationships.' ] },
+    { t: '21. Integrations & Automation', items: [
+      'OpenAI/API key planning for document extraction, AI summaries, report writing, and photo organization.',
+      'Email integration planning for Gmail or business inbox.',
+      'Calendar integration planning.',
+      'SMS/MMS integration planning.',
+      'Summit Supply API planning.',
+      'Measurement/report provider planning such as EagleView, Hover, Roofr, or other roof report sources if used.',
+      'QuickBooks, Stripe, Square, or payment processor planning.',
+      'Google Drive or cloud storage planning for documents and photos.',
+      'Webhook planning for forms, website leads, CRM updates, and notifications.',
+      'Backup/export planning so data is not trapped in one system.' ] },
+    { t: '22. Data Migration & Cleanup', items: [
+      'Import existing contacts.',
+      'Import existing leads.',
+      'Import current jobs.',
+      'Import old invoices if available.',
+      'Import documents and templates.',
+      'Create CSV import format for future lead lists.',
+      'Clean duplicates by name, phone, email, and address.',
+      'Normalize phone numbers, addresses, and service types.',
+      'Assign owners to imported leads.',
+      'Archive or tag test records so reporting is clean.' ] },
+    { t: '23. Training, SOPs & Handoff', items: [
+      'Create owner/admin walkthrough.',
+      'Create rep walkthrough.',
+      'Create PM walkthrough.',
+      'Create how-to guide for creating a lead, adding a contact, uploading photos, creating a document, sending a portal link, and closing out a job.',
+      'Create daily workflow checklist for the team.',
+      'Create launch-day QA checklist.',
+      'Create post-launch support checklist.',
+      'Create issue/ticket intake process.',
+      'Create final handoff package with links, logins, docs, and next-step priorities.' ] },
+    { t: '24. Security, Hosting & Admin Controls', items: [
+      'Set up hosting environment for CRM / portal.',
+      'Configure environment variables for API keys, domain settings, and integrations.',
+      'Set up admin-only pages.',
+      'Set up user access controls.',
+      'Set up data backup plan.',
+      'Set up error monitoring/log review process.',
+      'Set up basic uptime/health check if needed.',
+      'Set up safe API key storage.',
+      'Set up deployment notes so future updates do not break production.',
+      'Create access handoff list so owner knows what accounts exist and who controls them.' ] },
+    { t: '25. Launch Acceptance Checklist', items: [
+      'Logo appears correctly in CRM, website, documents, and portal.',
+      'Brand colors are applied consistently.',
+      'Users can log in.',
+      'Leads can be created and assigned.',
+      'Contacts and properties connect correctly.',
+      'Documents generate with correct customer/job data.',
+      'Client portal link opens and shows the right information.',
+      'Invoices show correct amounts and status.',
+      'Pipeline stages move correctly.',
+      'Commercial and residential workflows are separated clearly.',
+      'Test record is created from lead to project to invoice to closeout.',
+      'Owner understands how to add users and manage active jobs.',
+      'Northstar Studio receives final payment before final production handoff.',
+      'Monthly hosting/support plan is selected.',
+      'Post-launch improvement list is documented for Phase 2.' ] },
+  ];
+
+  NEEDS = [
+    { t: 'Company & Brand Assets', items: [
+      'Final company name to display publicly.',
+      'Best logo file, preferably transparent PNG or SVG.',
+      'Business phone number.',
+      'Business email address.',
+      'Business mailing address or service area.',
+      'Preferred domain name.',
+      'Social media links.',
+      'Any Canva graphics, flyers, or brand files.',
+      'Final service list: roofing, commercial, solar, gutters, repairs, coatings, maintenance, restoration.',
+      'Any slogan, tagline, or customer-facing wording to use.' ] },
+    { t: 'Business Documents', items: [
+      'Current invoice example.',
+      'Current estimate/proposal example.',
+      'Any church or special organization invoice format.',
+      'Current contract or work authorization.',
+      'NDA language, if already available.',
+      'PM onboarding docs, if already available.',
+      'Subcontractor agreement, if already available.',
+      'W-9 and COI if commercial vendor packets are needed.',
+      'Warranty documents.',
+      'Attorney review of legal docs before final use.' ] },
+    { t: 'Operations Information', items: [
+      'List of users who need CRM access.',
+      'Roles for each user: owner, admin, rep, PM, subcontractor, viewer.',
+      'Current lead sources.',
+      'Current sales process.',
+      'Current roofing and commercial scopes offered.',
+      'Material suppliers and account contacts.',
+      'Summit Supply account information if supplier workflow is planned.',
+      'Pricing sheets or common packages if available.',
+      'Current job photos/reports to use as examples.',
+      'Payment processor or accounting system currently used.' ] },
+    { t: 'Access / Technical Items', items: [
+      'Domain registrar login or invitation.',
+      'Website hosting login if one already exists.',
+      'Business email access or admin invitation.',
+      'Google Calendar / Gmail access if integrating.',
+      'Payment processor access if pay-now links are desired.',
+      'API keys paid directly or reimbursed monthly.',
+      'Any existing CRM exports as CSV.',
+      'Any Google Drive/Dropbox folder to migrate.',
+      'Preferred monthly support plan.',
+      'Down payment cleared before development begins.' ] },
+  ];
+
+  componentDidMount() {
+    try {
+      const saved = JSON.parse(localStorage.getItem(this.STORE_KEY) || 'null');
+      if (saved && typeof saved === 'object') {
+        this.setState({
+          checks: saved.checks || {},
+          needs: saved.needs || {},
+          selected: saved.selected || {},
+        });
+      }
+    } catch (e) { /* ignore */ }
+    setTimeout(() => {
+      const v = document.querySelector('video');
+      if (v) {
+        v.src = 'assets/hero.mp4';
+        v.muted = true;
+        const p = v.play();
+        if (p && p.catch) p.catch(() => {});
+      }
+    }, 300);
+  }
+
+  persist() {
+    try {
+      localStorage.setItem(this.STORE_KEY, JSON.stringify({
+        checks: this.state.checks,
+        needs: this.state.needs,
+        selected: this.state.selected,
+      }));
+    } catch (e) { /* ignore */ }
+  }
+
+  fmt(n) { return '$' + n.toLocaleString('en-US'); }
+
+  rowStyle(on) {
+    return 'display:flex;gap:10px;align-items:flex-start;cursor:pointer;user-select:none;font-size:13.5px;line-height:1.45;border-radius:10px;padding:9px 12px;transition:all 0.15s ease;' +
+      (on ? 'background:#FFFCEB;border:1px solid #E0CA22;color:#14131C;' : 'background:#FFFFFF;border:1px solid #E8E8EC;color:#14131C;');
+  }
+
+  boxStyle(on) {
+    return 'width:16px;height:16px;border-radius:5px;flex-shrink:0;margin-top:1px;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:800;font-style:normal;transition:all 0.15s ease;' +
+      (on ? 'background:#E0CA22;color:#010004;border:1.5px solid #B99F00;' : 'background:#FFFFFF;color:transparent;border:1.5px solid #9AA0AE;');
+  }
+
+  renderVals() {
+    const BASE = 2500;
+    const { checks, needs, selected } = this.state;
+
+    let totalItems = 0;
+    let totalChecked = 0;
+
+    const sections = this.DATA.map((s, si) => {
+      let secChecked = 0;
+      const items = s.items.map((label, ii) => {
+        const k = si + '-' + ii;
+        const on = !!checks[k];
+        if (on) secChecked++;
+        return {
+          label,
+          mark: on ? '✓' : '',
+          toggle: () => this.setState(
+            (st) => ({ checks: { ...st.checks, [k]: !st.checks[k] } }),
+            () => this.persist()
+          ),
+          rowStyle: this.rowStyle(on),
+          boxStyle: this.boxStyle(on),
+        };
+      });
+      totalItems += s.items.length;
+      totalChecked += secChecked;
+      const done = secChecked === s.items.length;
+      return {
+        title: s.t,
+        items,
+        count: secChecked + ' / ' + s.items.length,
+        badgeStyle: 'font-family:ui-monospace,Consolas,monospace;font-size:11px;font-weight:700;padding:4px 10px;border-radius:100px;white-space:nowrap;' +
+          (done ? 'background:#E0CA22;color:#010004;' : secChecked > 0 ? 'background:#FFFCEB;color:#8a7100;border:1px solid #E0CA22;' : 'background:#EFEFF3;color:#7A7F8E;'),
+      };
+    });
+
+    let needsTotal = 0;
+    let needsChecked = 0;
+    const needGroups = this.NEEDS.map((g, gi) => {
+      const items = g.items.map((label, ii) => {
+        const k = 'n' + gi + '-' + ii;
+        const on = !!needs[k];
+        needsTotal++;
+        if (on) needsChecked++;
+        return {
+          label,
+          mark: on ? '✓' : '',
+          toggle: () => this.setState(
+            (st) => ({ needs: { ...st.needs, [k]: !st.needs[k] } }),
+            () => this.persist()
+          ),
+          rowStyle: this.rowStyle(on),
+          boxStyle: this.boxStyle(on),
+        };
+      });
+      return { title: g.t, items };
+    });
+
+    const addonItems = this.ADDONS.map((a) => {
+      const on = !!selected[a.key];
+      return {
+        name: a.name,
+        desc: a.desc,
+        priceFmt: '+' + this.fmt(a.price),
+        mark: on ? '✓' : '',
+        toggle: () => this.setState(
+          (st) => ({ selected: { ...st.selected, [a.key]: !st.selected[a.key] } }),
+          () => this.persist()
+        ),
+        cardStyle: 'display:flex;gap:14px;align-items:flex-start;cursor:pointer;user-select:none;border-radius:14px;padding:16px 18px;transition:all 0.15s ease;' +
+          (on
+            ? 'background:linear-gradient(180deg,#FFFCEB,#FBF4CE);border:1.5px solid #E0CA22;box-shadow:0 8px 24px -14px rgba(224,202,34,0.8);'
+            : 'background:#FFFFFF;border:1.5px solid #E8E8EC;'),
+        dotStyle: 'width:22px;height:22px;border-radius:50%;flex-shrink:0;margin-top:1px;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;transition:all 0.15s ease;' +
+          (on ? 'background:#E0CA22;color:#010004;border:1.5px solid #B99F00;' : 'background:#FFFFFF;color:transparent;border:1.5px solid #C6C6CE;'),
+        priceStyle: 'font-weight:700;font-size:15px;white-space:nowrap;' + (on ? 'color:#B99F00;' : 'color:#12295E;'),
+      };
+    });
+
+    const addonTotal = this.ADDONS.reduce((t, a) => t + (selected[a.key] ? a.price : 0), 0);
+    const count = this.ADDONS.filter((a) => selected[a.key]).length;
+    const total = BASE + addonTotal;
+    const half = addonTotal / 2;
+
+    return {
+      sections,
+      needGroups,
+      addonItems,
+      progressLine: totalChecked + ' of ' + totalItems + ' setup checkpoints tracked',
+      needsLine: needsChecked === 0 ? '' : needsChecked + ' of ' + needsTotal + ' ready to send.',
+      totalFmt: this.fmt(total),
+      summaryLine: count === 0
+        ? 'Base package only — tap add-ons above to build it up.'
+        : count + ' add-on' + (count > 1 ? 's' : '') + ' selected · ' + this.fmt(BASE) + ' base + ' + this.fmt(addonTotal),
+      planKicker: count === 0
+        ? 'White Label · ' + this.fmt(total) + ' total'
+        : 'White Label + ' + count + ' add-on' + (count > 1 ? 's' : '') + ' · ' + this.fmt(total) + ' total',
+      downFmt: this.fmt(1000 + half),
+      deliveryFmt: this.fmt(1000 + half),
+      finalFmt: this.fmt(500),
+    };
+  }
+}
+</script>
+</body>
+</html>

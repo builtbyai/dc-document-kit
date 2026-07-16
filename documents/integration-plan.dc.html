@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="../runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Meridian CRM × Summit Supply — Integration Plan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  body{margin:0;background:#FBF9F4;color:#16213A;font-family:"Space Grotesk","Segoe UI",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased;}
+  a{color:#A2823C;text-decoration:none;}
+  a:hover{color:#C3A35B;}
+  ::selection{background:rgba(195,163,91,0.30);}
+</style>
+</helmet>
+
+<!-- TOPBAR -->
+<div style="border-bottom:1px solid #E7E1D3;background:#FBF9F4;">
+  <div style="max-width:1080px;margin:0 auto;padding:0 24px;height:56px;display:flex;align-items:center;justify-content:space-between;gap:16px;">
+    <div style="font-weight:700;letter-spacing:-0.01em;font-size:17px;color:#0A1628;">Meridian<span style="color:#A2823C;"> CRM</span> <span style="color:#7A839A;font-weight:400;">×</span> Summit&nbsp;Supply</div>
+    <div style="font-family:ui-monospace,Consolas,monospace;font-size:11px;letter-spacing:0.12em;text-transform:uppercase;color:#7A839A;">Integration Plan · v2</div>
+  </div>
+</div>
+
+<!-- HERO + 3D PIPELINE -->
+<section data-screen-label="Hero" style="background:linear-gradient(180deg,#0A1628 0%,#12233D 100%);color:#fff;overflow:hidden;position:relative;">
+  <div style="position:absolute;inset:0;background:radial-gradient(70% 60% at 80% 0%,rgba(195,163,91,0.14),transparent 55%);pointer-events:none;"></div>
+  <div style="max-width:1080px;margin:0 auto;padding:72px 24px 24px;position:relative;">
+    <div style="font-family:ui-monospace,Consolas,monospace;font-size:11px;letter-spacing:0.22em;text-transform:uppercase;color:#E7CE8A;font-weight:600;">Supplier Sync · Paid Add-On</div>
+    <h1 style="margin:14px 0 0;font-size:clamp(34px,5.4vw,56px);font-weight:700;letter-spacing:-0.03em;line-height:1.04;max-width:19ch;text-wrap:balance;">From storm lead to <span style="color:#E7CE8A;">material delivery</span> — without leaving the system.</h1>
+    <p style="margin:18px 0 0;font-size:clamp(16px,2vw,19px);color:#B7C2D6;max-width:52ch;line-height:1.55;">Summit Supply becomes the pricing, ordering, delivery, and invoicing layer behind the roof file. Meridian CRM owns the first three steps today — Summit lights up the last four.</p>
+    <sc-if value="{{ showStats }}" hint-placeholder-val="{{ true }}">
+      <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:26px;">
+        <div style="display:flex;align-items:baseline;gap:8px;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.12);border-radius:10px;padding:9px 14px;"><b style="font-size:20px;color:#E7CE8A;">7</b><span style="font-size:13px;color:#B7C2D6;">Summit API domains</span></div>
+        <div style="display:flex;align-items:baseline;gap:8px;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.12);border-radius:10px;padding:9px 14px;"><b style="font-size:20px;color:#E7CE8A;">5</b><span style="font-size:13px;color:#B7C2D6;">build phases</span></div>
+        <div style="display:flex;align-items:baseline;gap:8px;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.12);border-radius:10px;padding:9px 14px;"><b style="font-size:20px;color:#E7CE8A;">4</b><span style="font-size:13px;color:#B7C2D6;">pricing tiers</span></div>
+      </div>
+    </sc-if>
+  </div>
+
+  <!-- Isometric pipeline scene -->
+  <div style="max-width:1080px;margin:0 auto;padding:0 24px;position:relative;">
+    <div style="height:470px;display:flex;align-items:center;justify-content:center;perspective:1600px;overflow:visible;">
+      <div style="transform:rotateX(56deg) rotateZ(-45deg);transform-style:preserve-3d;">
+        <div style="display:grid;grid-template-columns:repeat(4,132px);gap:24px;transform-style:preserve-3d;">
+
+          <div style="width:132px;height:132px;border-radius:12px;padding:13px;display:flex;flex-direction:column;justify-content:space-between;box-sizing:border-box;background:linear-gradient(135deg,#1E3350,#12233D);border:1px solid rgba(255,255,255,0.16);box-shadow:1px 1px 0 #060F1D,2px 2px 0 #060F1D,3px 3px 0 #060F1D,4px 4px 0 #060F1D,5px 5px 0 #060F1D,6px 6px 0 #060F1D,7px 7px 0 #060F1D,8px 8px 0 #060F1D,9px 9px 0 #060F1D,10px 10px 0 #060F1D,26px 26px 42px rgba(0,0,0,0.45);">
+            <span style="font-family:ui-monospace,Consolas,monospace;font-size:12px;color:#8A97AE;">01</span>
+            <div><div style="font-weight:600;font-size:15px;line-height:1.15;">Storm Lead</div><div style="font-family:ui-monospace,Consolas,monospace;font-size:9px;letter-spacing:0.1em;text-transform:uppercase;color:#8A97AE;margin-top:4px;">Have</div></div>
+          </div>
+
+          <div style="width:132px;height:132px;border-radius:12px;padding:13px;display:flex;flex-direction:column;justify-content:space-between;box-sizing:border-box;background:linear-gradient(135deg,#1E3350,#12233D);border:1px solid rgba(255,255,255,0.16);box-shadow:1px 1px 0 #060F1D,2px 2px 0 #060F1D,3px 3px 0 #060F1D,4px 4px 0 #060F1D,5px 5px 0 #060F1D,6px 6px 0 #060F1D,7px 7px 0 #060F1D,8px 8px 0 #060F1D,9px 9px 0 #060F1D,10px 10px 0 #060F1D,26px 26px 42px rgba(0,0,0,0.45);">
+            <span style="font-family:ui-monospace,Consolas,monospace;font-size:12px;color:#8A97AE;">02</span>
+            <div><div style="font-weight:600;font-size:15px;line-height:1.15;">Roof Measurements</div><div style="font-family:ui-monospace,Consolas,monospace;font-size:9px;letter-spacing:0.1em;text-transform:uppercase;color:#8A97AE;margin-top:4px;">Have</div></div>
+          </div>
+
+          <div style="width:132px;height:132px;border-radius:12px;padding:13px;display:flex;flex-direction:column;justify-content:space-between;box-sizing:border-box;background:linear-gradient(135deg,#1E3350,#12233D);border:1px solid rgba(255,255,255,0.16);box-shadow:1px 1px 0 #060F1D,2px 2px 0 #060F1D,3px 3px 0 #060F1D,4px 4px 0 #060F1D,5px 5px 0 #060F1D,6px 6px 0 #060F1D,7px 7px 0 #060F1D,8px 8px 0 #060F1D,9px 9px 0 #060F1D,10px 10px 0 #060F1D,26px 26px 42px rgba(0,0,0,0.45);">
+            <span style="font-family:ui-monospace,Consolas,monospace;font-size:12px;color:#8A97AE;">03</span>
+            <div><div style="font-weight:600;font-size:15px;line-height:1.15;">Material List</div><div style="font-family:ui-monospace,Consolas,monospace;font-size:9px;letter-spacing:0.1em;text-transform:uppercase;color:#8A97AE;margin-top:4px;">Have · enhanced</div></div>
+          </div>
+
+          <div style="width:132px;height:132px;border-radius:12px;padding:13px;display:flex;flex-direction:column;justify-content:space-between;box-sizing:border-box;transform:translateZ(34px);background:linear-gradient(135deg,#E7CE8A,#C3A35B);color:#0A1628;border:1px solid #F2E2B0;box-shadow:1px 1px 0 #7A5F24,2px 2px 0 #7A5F24,3px 3px 0 #7A5F24,4px 4px 0 #7A5F24,5px 5px 0 #7A5F24,6px 6px 0 #7A5F24,7px 7px 0 #7A5F24,8px 8px 0 #7A5F24,9px 9px 0 #7A5F24,10px 10px 0 #7A5F24,30px 30px 46px rgba(0,0,0,0.5);">
+            <span style="font-family:ui-monospace,Consolas,monospace;font-size:12px;color:#7A5F24;">04</span>
+            <div><div style="font-weight:700;font-size:15px;line-height:1.15;">Live Summit Pricing</div><div style="font-family:ui-monospace,Consolas,monospace;font-size:9px;letter-spacing:0.1em;text-transform:uppercase;color:#7A5F24;margin-top:4px;">New</div></div>
+          </div>
+
+          <div style="width:132px;height:132px;border-radius:12px;padding:13px;display:flex;flex-direction:column;justify-content:space-between;box-sizing:border-box;transform:translateZ(34px);background:linear-gradient(135deg,#E7CE8A,#C3A35B);color:#0A1628;border:1px solid #F2E2B0;box-shadow:1px 1px 0 #7A5F24,2px 2px 0 #7A5F24,3px 3px 0 #7A5F24,4px 4px 0 #7A5F24,5px 5px 0 #7A5F24,6px 6px 0 #7A5F24,7px 7px 0 #7A5F24,8px 8px 0 #7A5F24,9px 9px 0 #7A5F24,10px 10px 0 #7A5F24,30px 30px 46px rgba(0,0,0,0.5);">
+            <span style="font-family:ui-monospace,Consolas,monospace;font-size:12px;color:#7A5F24;">05</span>
+            <div><div style="font-weight:700;font-size:15px;line-height:1.15;">Order Approval</div><div style="font-family:ui-monospace,Consolas,monospace;font-size:9px;letter-spacing:0.1em;text-transform:uppercase;color:#7A5F24;margin-top:4px;">New</div></div>
+          </div>
+
+          <div style="width:132px;height:132px;border-radius:12px;padding:13px;display:flex;flex-direction:column;justify-content:space-between;box-sizing:border-box;transform:translateZ(34px);background:linear-gradient(135deg,#E7CE8A,#C3A35B);color:#0A1628;border:1px solid #F2E2B0;box-shadow:1px 1px 0 #7A5F24,2px 2px 0 #7A5F24,3px 3px 0 #7A5F24,4px 4px 0 #7A5F24,5px 5px 0 #7A5F24,6px 6px 0 #7A5F24,7px 7px 0 #7A5F24,8px 8px 0 #7A5F24,9px 9px 0 #7A5F24,10px 10px 0 #7A5F24,30px 30px 46px rgba(0,0,0,0.5);">
+            <span style="font-family:ui-monospace,Consolas,monospace;font-size:12px;color:#7A5F24;">06</span>
+            <div><div style="font-weight:700;font-size:15px;line-height:1.15;">Delivery Tracking</div><div style="font-family:ui-monospace,Consolas,monospace;font-size:9px;letter-spacing:0.1em;text-transform:uppercase;color:#7A5F24;margin-top:4px;">New</div></div>
+          </div>
+
+          <div style="width:132px;height:132px;border-radius:12px;padding:13px;display:flex;flex-direction:column;justify-content:space-between;box-sizing:border-box;transform:translateZ(34px);background:linear-gradient(135deg,#E7CE8A,#C3A35B);color:#0A1628;border:1px solid #F2E2B0;box-shadow:1px 1px 0 #7A5F24,2px 2px 0 #7A5F24,3px 3px 0 #7A5F24,4px 4px 0 #7A5F24,5px 5px 0 #7A5F24,6px 6px 0 #7A5F24,7px 7px 0 #7A5F24,8px 8px 0 #7A5F24,9px 9px 0 #7A5F24,10px 10px 0 #7A5F24,30px 30px 46px rgba(0,0,0,0.5);">
+            <span style="font-family:ui-monospace,Consolas,monospace;font-size:12px;color:#7A5F24;">07</span>
+            <div><div style="font-weight:700;font-size:15px;line-height:1.15;">Invoice &amp; Profit</div><div style="font-family:ui-monospace,Consolas,monospace;font-size:9px;letter-spacing:0.1em;text-transform:uppercase;color:#7A5F24;margin-top:4px;">New</div></div>
+          </div>
+
+          <div style="width:132px;height:132px;border-radius:12px;padding:13px;display:flex;flex-direction:column;justify-content:flex-end;box-sizing:border-box;transform:translateZ(68px);background:rgba(231,206,138,0.08);border:1px dashed rgba(231,206,138,0.55);box-shadow:30px 30px 46px rgba(0,0,0,0.35);">
+            <div style="font-weight:600;font-size:14px;line-height:1.25;color:#E7CE8A;">True job margin<br><span style="font-family:ui-monospace,Consolas,monospace;font-size:9px;letter-spacing:0.1em;text-transform:uppercase;color:#B7C2D6;">the outcome</span></div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+    <div style="display:flex;gap:22px;flex-wrap:wrap;justify-content:center;font-size:13px;color:#B7C2D6;padding:0 0 34px;">
+      <span style="display:inline-flex;align-items:center;gap:8px;"><i style="width:11px;height:11px;border-radius:3px;background:#1E3350;border:1px solid rgba(255,255,255,0.25);"></i> In Meridian CRM today</span>
+      <span style="display:inline-flex;align-items:center;gap:8px;"><i style="width:11px;height:11px;border-radius:3px;background:#C3A35B;"></i> Added by Summit Supply</span>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section data-screen-label="Features" style="padding:72px 0;">
+  <div style="max-width:1080px;margin:0 auto;padding:0 24px;">
+    <div style="font-family:ui-monospace,Consolas,monospace;font-size:11px;letter-spacing:0.22em;text-transform:uppercase;color:#A2823C;font-weight:600;">Feature by feature</div>
+    <h2 style="margin:10px 0 8px;font-size:clamp(26px,3.4vw,34px);font-weight:700;letter-spacing:-0.02em;color:#0A1628;">Seven APIs, one roof file</h2>
+    <p style="margin:0 0 30px;color:#46516A;font-size:17px;max-width:56ch;">Each Summit domain maps to one concrete surface in the job. Pricing is the money feature.</p>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:10px;">
+
+      <div style="display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid #E7E1D3;border-radius:12px;padding:16px 18px;" style-hover="border-color:#C3A35B;">
+        <div style="width:12px;height:12px;flex-shrink:0;margin-top:6px;background:#1E3350;transform:rotate(45deg);border-radius:3px;"></div>
+        <div><div style="font-family:ui-monospace,Consolas,monospace;font-size:10px;letter-spacing:0.1em;text-transform:uppercase;color:#A2823C;font-weight:600;">Product API</div><div style="font-weight:600;font-size:16px;color:#0A1628;">Searchable catalog</div><div style="font-size:14px;color:#46516A;line-height:1.5;margin-top:2px;">Full roofing catalog with availability, images, and favorites.</div></div>
+      </div>
+
+      <div style="display:flex;gap:14px;align-items:flex-start;background:linear-gradient(180deg,#FFFDF8,#F5F1E8);border:1px solid #C3A35B;border-radius:12px;padding:16px 18px;">
+        <div style="width:12px;height:12px;flex-shrink:0;margin-top:6px;background:#C3A35B;transform:rotate(45deg);border-radius:3px;"></div>
+        <div><div style="font-family:ui-monospace,Consolas,monospace;font-size:10px;letter-spacing:0.1em;text-transform:uppercase;color:#A2823C;font-weight:600;">Pricing API · the money feature</div><div style="font-weight:600;font-size:16px;color:#0A1628;">Live, account-specific pricing</div><div style="font-size:14px;color:#46516A;line-height:1.5;margin-top:2px;">Measurements → quantities → live per-branch, per-account pricing.</div></div>
+      </div>
+
+      <div style="display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid #E7E1D3;border-radius:12px;padding:16px 18px;" style-hover="border-color:#C3A35B;">
+        <div style="width:12px;height:12px;flex-shrink:0;margin-top:6px;background:#1E3350;transform:rotate(45deg);border-radius:3px;"></div>
+        <div><div style="font-family:ui-monospace,Consolas,monospace;font-size:10px;letter-spacing:0.1em;text-transform:uppercase;color:#A2823C;font-weight:600;">Location API</div><div style="font-weight:600;font-size:16px;color:#0A1628;">Automatic branch select</div><div style="font-size:14px;color:#46516A;line-height:1.5;margin-top:2px;">Property address auto-picks the nearest Summit branch.</div></div>
+      </div>
+
+      <div style="display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid #E7E1D3;border-radius:12px;padding:16px 18px;" style-hover="border-color:#C3A35B;">
+        <div style="width:12px;height:12px;flex-shrink:0;margin-top:6px;background:#1E3350;transform:rotate(45deg);border-radius:3px;"></div>
+        <div><div style="font-family:ui-monospace,Consolas,monospace;font-size:10px;letter-spacing:0.1em;text-transform:uppercase;color:#A2823C;font-weight:600;">Account API</div><div style="font-weight:600;font-size:16px;color:#0A1628;">Account structure</div><div style="font-size:14px;color:#46516A;line-height:1.5;margin-top:2px;">Sold-To / Bill-To / Ship-To — the hierarchy pricing depends on.</div></div>
+      </div>
+
+      <div style="display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid #E7E1D3;border-radius:12px;padding:16px 18px;" style-hover="border-color:#C3A35B;">
+        <div style="width:12px;height:12px;flex-shrink:0;margin-top:6px;background:#C3A35B;transform:rotate(45deg);border-radius:3px;"></div>
+        <div><div style="font-family:ui-monospace,Consolas,monospace;font-size:10px;letter-spacing:0.1em;text-transform:uppercase;color:#A2823C;font-weight:600;">Order API</div><div style="font-weight:600;font-size:16px;color:#0A1628;">Place orders directly</div><div style="font-size:14px;color:#46516A;line-height:1.5;margin-top:2px;">Approved orders submit to the branch — never auto-placed, always gated.</div></div>
+      </div>
+
+      <div style="display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid #E7E1D3;border-radius:12px;padding:16px 18px;" style-hover="border-color:#C3A35B;">
+        <div style="width:12px;height:12px;flex-shrink:0;margin-top:6px;background:#C3A35B;transform:rotate(45deg);border-radius:3px;"></div>
+        <div><div style="font-family:ui-monospace,Consolas,monospace;font-size:10px;letter-spacing:0.1em;text-transform:uppercase;color:#A2823C;font-weight:600;">Notification API</div><div style="font-weight:600;font-size:16px;color:#0A1628;">Live delivery updates</div><div style="font-size:14px;color:#46516A;line-height:1.5;margin-top:2px;">Shipment webhooks become job-timeline events and crew alerts.</div></div>
+      </div>
+
+      <div style="display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid #E7E1D3;border-radius:12px;padding:16px 18px;" style-hover="border-color:#C3A35B;">
+        <div style="width:12px;height:12px;flex-shrink:0;margin-top:6px;background:#C3A35B;transform:rotate(45deg);border-radius:3px;"></div>
+        <div><div style="font-family:ui-monospace,Consolas,monospace;font-size:10px;letter-spacing:0.1em;text-transform:uppercase;color:#A2823C;font-weight:600;">Invoice API</div><div style="font-weight:600;font-size:16px;color:#0A1628;">Job costing</div><div style="font-size:14px;color:#46516A;line-height:1.5;margin-top:2px;">Invoices flow back for ordered-vs-invoiced variance and true margin.</div></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ROADMAP -->
+<section data-screen-label="Roadmap" style="padding:0 0 72px;">
+  <div style="max-width:1080px;margin:0 auto;padding:0 24px;">
+    <div style="font-family:ui-monospace,Consolas,monospace;font-size:11px;letter-spacing:0.22em;text-transform:uppercase;color:#A2823C;font-weight:600;">The build sequence</div>
+    <h2 style="margin:10px 0 8px;font-size:clamp(26px,3.4vw,34px);font-weight:700;letter-spacing:-0.02em;color:#0A1628;">Ship value before risk</h2>
+    <p style="margin:0 0 30px;color:#46516A;font-size:17px;max-width:56ch;">Five phases — visible value early, order-automation risk last.</p>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;align-items:stretch;">
+
+      <div style="background:#fff;border:1px solid #E7E1D3;border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:8px;">
+        <div style="display:flex;justify-content:space-between;align-items:center;"><span style="font-family:ui-monospace,Consolas,monospace;font-weight:700;color:#0A1628;">1</span><span style="font-family:ui-monospace,Consolas,monospace;font-size:9px;letter-spacing:0.08em;text-transform:uppercase;padding:3px 8px;border-radius:100px;font-weight:600;background:#E7F6EF;color:#12996B;">No risk</span></div>
+        <div style="font-weight:600;font-size:15px;color:#0A1628;line-height:1.2;">Supplier Intelligence</div>
+        <div style="font-size:13px;color:#46516A;line-height:1.45;">Account connect, branch lookup, product search, favorites.</div>
+      </div>
+
+      <div style="background:#fff;border:1px solid #E7E1D3;border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:8px;">
+        <div style="display:flex;justify-content:space-between;align-items:center;"><span style="font-family:ui-monospace,Consolas,monospace;font-weight:700;color:#0A1628;">2</span><span style="font-family:ui-monospace,Consolas,monospace;font-size:9px;letter-spacing:0.08em;text-transform:uppercase;padding:3px 8px;border-radius:100px;font-weight:600;background:#E7F6EF;color:#12996B;">Low risk</span></div>
+        <div style="font-weight:600;font-size:15px;color:#0A1628;line-height:1.2;">Pricing in Estimates</div>
+        <div style="font-size:13px;color:#46516A;line-height:1.45;">Live pricing, price snapshot, margin calc, customer quote.</div>
+      </div>
+
+      <div style="background:#fff;border:1px solid #E7E1D3;border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:8px;">
+        <div style="display:flex;justify-content:space-between;align-items:center;"><span style="font-family:ui-monospace,Consolas,monospace;font-weight:700;color:#0A1628;">3</span><span style="font-family:ui-monospace,Consolas,monospace;font-size:9px;letter-spacing:0.08em;text-transform:uppercase;padding:3px 8px;border-radius:100px;font-weight:600;background:#FBEFD9;color:#D98A1F;">Gated</span></div>
+        <div style="font-weight:600;font-size:15px;color:#0A1628;line-height:1.2;">Order Drafting</div>
+        <div style="font-size:13px;color:#46516A;line-height:1.45;">Draft from material list, approval flow, manual submit only.</div>
+      </div>
+
+      <div style="background:#fff;border:1px solid #E7E1D3;border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:8px;">
+        <div style="display:flex;justify-content:space-between;align-items:center;"><span style="font-family:ui-monospace,Consolas,monospace;font-weight:700;color:#0A1628;">4</span><span style="font-family:ui-monospace,Consolas,monospace;font-size:9px;letter-spacing:0.08em;text-transform:uppercase;padding:3px 8px;border-radius:100px;font-weight:600;background:#FBEFD9;color:#D98A1F;">Live data</span></div>
+        <div style="font-weight:600;font-size:15px;color:#0A1628;line-height:1.2;">Production Tracking</div>
+        <div style="font-size:13px;color:#46516A;line-height:1.45;">Webhooks, delivery timeline, crew &amp; customer alerts.</div>
+      </div>
+
+      <div style="background:#fff;border:1px solid #E7E1D3;border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:8px;">
+        <div style="display:flex;justify-content:space-between;align-items:center;"><span style="font-family:ui-monospace,Consolas,monospace;font-weight:700;color:#0A1628;">5</span><span style="font-family:ui-monospace,Consolas,monospace;font-size:9px;letter-spacing:0.08em;text-transform:uppercase;padding:3px 8px;border-radius:100px;font-weight:600;background:#FBE9E7;color:#D6483B;">Financial</span></div>
+        <div style="font-weight:600;font-size:15px;color:#0A1628;line-height:1.2;">Invoice Reconciliation</div>
+        <div style="font-size:13px;color:#46516A;line-height:1.45;">Invoice sync, estimate-vs-actual, profit dashboard.</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ARCHITECTURE: 3D STACK + GUARDRAILS -->
+<section data-screen-label="Architecture" style="background:linear-gradient(180deg,#0A1628 0%,#12233D 100%);color:#fff;overflow:hidden;">
+  <div style="max-width:1080px;margin:0 auto;padding:72px 24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:40px;align-items:center;">
+
+    <div>
+      <div style="font-family:ui-monospace,Consolas,monospace;font-size:11px;letter-spacing:0.22em;text-transform:uppercase;color:#E7CE8A;font-weight:600;">Under the hood</div>
+      <h2 style="margin:10px 0 8px;font-size:clamp(26px,3.4vw,34px);font-weight:700;letter-spacing:-0.02em;">One clean, swappable layer</h2>
+      <p style="margin:0 0 22px;color:#B7C2D6;font-size:16px;line-height:1.6;max-width:46ch;">Summit calls never scatter through the app. A supplier-agnostic interface sits between the roof file and a single Summit adapter — so another supplier can drop in later without rewriting the workflow.</p>
+      <sc-if value="{{ showGuardrails }}" hint-placeholder-val="{{ true }}">
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;font-size:13.5px;line-height:1.5;">
+          <div>
+            <div style="font-weight:600;color:#7BE0B4;margin-bottom:8px;">Safe — build these</div>
+            <div style="color:#B7C2D6;display:flex;flex-direction:column;gap:6px;"><span>✓ Contractor's own pricing, own jobs</span><span>✓ Their orders, tracked in-app</span><span>✓ Their invoices → job cost</span></div>
+          </div>
+          <div>
+            <div style="font-weight:600;color:#F2938A;margin-bottom:8px;">Never build these</div>
+            <div style="color:#B7C2D6;display:flex;flex-direction:column;gap:6px;"><span>✕ Supplier price comparison</span><span>✕ Reselling pricing data</span><span>✕ Shared tokens across companies</span></div>
+          </div>
+        </div>
+      </sc-if>
+    </div>
+
+    <div style="height:420px;display:flex;align-items:center;justify-content:center;perspective:1400px;">
+      <div style="transform:rotateX(56deg) rotateZ(-45deg);transform-style:preserve-3d;">
+        <div style="position:relative;width:280px;height:200px;transform-style:preserve-3d;">
+
+          <div style="position:absolute;inset:0;border-radius:14px;background:linear-gradient(135deg,#E7CE8A,#C3A35B);color:#0A1628;box-shadow:1px 1px 0 #7A5F24,2px 2px 0 #7A5F24,3px 3px 0 #7A5F24,4px 4px 0 #7A5F24,5px 5px 0 #7A5F24,6px 6px 0 #7A5F24,7px 7px 0 #7A5F24,8px 8px 0 #7A5F24,30px 30px 50px rgba(0,0,0,0.55);padding:16px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:space-between;">
+            <div style="font-family:ui-monospace,Consolas,monospace;font-size:10px;letter-spacing:0.12em;text-transform:uppercase;color:#7A5F24;">Adapter</div>
+            <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:flex-end;">
+              <span style="font-family:ui-monospace,Consolas,monospace;font-size:11px;padding:4px 9px;border-radius:7px;background:#0A1628;color:#E7CE8A;font-weight:700;">Summit Supply</span>
+              <span style="font-family:ui-monospace,Consolas,monospace;font-size:11px;padding:4px 9px;border-radius:7px;border:1px dashed rgba(10,22,40,0.4);color:#5c4d22;">Northline</span>
+              <span style="font-family:ui-monospace,Consolas,monospace;font-size:11px;padding:4px 9px;border-radius:7px;border:1px dashed rgba(10,22,40,0.4);color:#5c4d22;">Ridgeway</span>
+            </div>
+          </div>
+
+          <div style="position:absolute;inset:0;border-radius:14px;transform:translateZ(70px);background:linear-gradient(135deg,#24406B,#16294A);border:1px solid rgba(255,255,255,0.18);box-shadow:1px 1px 0 #081221,2px 2px 0 #081221,3px 3px 0 #081221,4px 4px 0 #081221,5px 5px 0 #081221,6px 6px 0 #081221,7px 7px 0 #081221,8px 8px 0 #081221,24px 24px 40px rgba(0,0,0,0.4);padding:16px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:space-between;">
+            <div style="font-family:ui-monospace,Consolas,monospace;font-size:10px;letter-spacing:0.12em;text-transform:uppercase;color:#8A97AE;">Generic interface</div>
+            <div style="font-size:13px;color:#CBD8EC;line-height:1.4;">Catalog · Pricing · Order · Webhook · Invoice · Account</div>
+          </div>
+
+          <div style="position:absolute;inset:0;border-radius:14px;transform:translateZ(140px);background:#FBF9F4;color:#0A1628;border:1px solid #E7E1D3;box-shadow:1px 1px 0 #C9C2B0,2px 2px 0 #C9C2B0,3px 3px 0 #C9C2B0,4px 4px 0 #C9C2B0,5px 5px 0 #C9C2B0,6px 6px 0 #C9C2B0,18px 18px 34px rgba(0,0,0,0.35);padding:16px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:space-between;">
+            <div style="font-family:ui-monospace,Consolas,monospace;font-size:10px;letter-spacing:0.12em;text-transform:uppercase;color:#A2823C;">The roof file</div>
+            <div style="font-size:15px;font-weight:600;line-height:1.35;">What contractors see —<br>estimate, order, delivery, cost</div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- TIERS -->
+<sc-if value="{{ showTiers }}" hint-placeholder-val="{{ true }}">
+  <section data-screen-label="Tiers" style="padding:72px 0 40px;">
+    <div style="max-width:1080px;margin:0 auto;padding:0 24px;">
+      <div style="font-family:ui-monospace,Consolas,monospace;font-size:11px;letter-spacing:0.22em;text-transform:uppercase;color:#A2823C;font-weight:600;">How it's packaged</div>
+      <h2 style="margin:10px 0 30px;font-size:clamp(26px,3.4vw,34px);font-weight:700;letter-spacing:-0.02em;color:#0A1628;">A paid add-on, not a free tweak</h2>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;">
+
+        <div style="background:#fff;border:1px solid #E7E1D3;border-radius:12px;padding:18px 16px;display:flex;flex-direction:column;gap:6px;">
+          <span style="font-family:ui-monospace,Consolas,monospace;font-size:10px;letter-spacing:0.12em;text-transform:uppercase;color:#7A839A;">Tier 01</span>
+          <div style="font-weight:700;font-size:17px;color:#0A1628;">Basic</div>
+          <div style="font-size:13.5px;color:#46516A;line-height:1.45;">Product search, branch lookup, favorites.</div>
+          <div style="display:flex;gap:3px;margin-top:8px;"><i style="height:5px;flex:1;border-radius:3px;background:#C3A35B;"></i><i style="height:5px;flex:1;border-radius:3px;background:#E7E1D3;"></i><i style="height:5px;flex:1;border-radius:3px;background:#E7E1D3;"></i><i style="height:5px;flex:1;border-radius:3px;background:#E7E1D3;"></i></div>
+        </div>
+
+        <div style="background:#fff;border:1px solid #E7E1D3;border-radius:12px;padding:18px 16px;display:flex;flex-direction:column;gap:6px;">
+          <span style="font-family:ui-monospace,Consolas,monospace;font-size:10px;letter-spacing:0.12em;text-transform:uppercase;color:#7A839A;">Tier 02</span>
+          <div style="font-weight:700;font-size:17px;color:#0A1628;">Pro</div>
+          <div style="font-size:13.5px;color:#46516A;line-height:1.45;">Live pricing, templates, estimate sync.</div>
+          <div style="display:flex;gap:3px;margin-top:8px;"><i style="height:5px;flex:1;border-radius:3px;background:#C3A35B;"></i><i style="height:5px;flex:1;border-radius:3px;background:#C3A35B;"></i><i style="height:5px;flex:1;border-radius:3px;background:#E7E1D3;"></i><i style="height:5px;flex:1;border-radius:3px;background:#E7E1D3;"></i></div>
+        </div>
+
+        <div style="background:#fff;border:1px solid #E7E1D3;border-radius:12px;padding:18px 16px;display:flex;flex-direction:column;gap:6px;">
+          <span style="font-family:ui-monospace,Consolas,monospace;font-size:10px;letter-spacing:0.12em;text-transform:uppercase;color:#7A839A;">Tier 03</span>
+          <div style="font-weight:700;font-size:17px;color:#0A1628;">Operations</div>
+          <div style="font-size:13.5px;color:#46516A;line-height:1.45;">Ordering, delivery tracking, invoice sync.</div>
+          <div style="display:flex;gap:3px;margin-top:8px;"><i style="height:5px;flex:1;border-radius:3px;background:#C3A35B;"></i><i style="height:5px;flex:1;border-radius:3px;background:#C3A35B;"></i><i style="height:5px;flex:1;border-radius:3px;background:#C3A35B;"></i><i style="height:5px;flex:1;border-radius:3px;background:#E7E1D3;"></i></div>
+        </div>
+
+        <div style="background:linear-gradient(180deg,#0A1628,#12233D);border:1px solid #0A1628;border-radius:12px;padding:18px 16px;display:flex;flex-direction:column;gap:6px;">
+          <span style="font-family:ui-monospace,Consolas,monospace;font-size:10px;letter-spacing:0.12em;text-transform:uppercase;color:#E7CE8A;">Tier 04 · Flagship</span>
+          <div style="font-weight:700;font-size:17px;color:#fff;">White Label</div>
+          <div style="font-size:13.5px;color:#B7C2D6;line-height:1.45;">OAuth onboarding, token isolation, multi-supplier framework.</div>
+          <div style="display:flex;gap:3px;margin-top:8px;"><i style="height:5px;flex:1;border-radius:3px;background:#E7CE8A;"></i><i style="height:5px;flex:1;border-radius:3px;background:#E7CE8A;"></i><i style="height:5px;flex:1;border-radius:3px;background:#E7CE8A;"></i><i style="height:5px;flex:1;border-radius:3px;background:#E7CE8A;"></i></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+</sc-if>
+
+<!-- PITCH + FOOTER -->
+<section data-screen-label="Pitch" style="padding:32px 0 0;">
+  <div style="max-width:1080px;margin:0 auto;padding:0 24px;">
+    <div style="background:linear-gradient(135deg,#0A1628,#1E3350);color:#fff;border-radius:20px;padding:clamp(30px,4vw,44px);text-align:center;position:relative;overflow:hidden;">
+      <div style="position:absolute;inset:0;background:radial-gradient(50% 80% at 50% 0%,rgba(195,163,91,0.18),transparent 60%);"></div>
+      <div style="position:relative;font-size:clamp(22px,3.2vw,32px);font-weight:700;letter-spacing:-0.02em;line-height:1.2;text-wrap:balance;">"From storm lead to material delivery — <span style="color:#E7CE8A;">without leaving the system.</span>"</div>
+      <div style="position:relative;margin-top:14px;color:#B7C2D6;font-size:16px;">A major operational layer, priced as one. Meridian CRM becomes the roofing operating system.</div>
+    </div>
+  </div>
+</section>
+
+<footer style="padding:36px 0 48px;">
+  <div style="max-width:1080px;margin:0 auto;padding:0 24px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;">
+    <div style="font-size:19px;font-weight:700;color:#0A1628;letter-spacing:-0.01em;">Meridian<span style="color:#A2823C;"> CRM</span> <span style="color:#7A839A;font-weight:400;">× Summit Supply</span></div>
+    <div style="font-family:ui-monospace,Consolas,monospace;font-size:11px;letter-spacing:0.08em;color:#7A839A;text-transform:uppercase;">Northstar Studio · Integration Blueprint v2 · 2026-07-09</div>
+  </div>
+</footer>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{
+  &quot;showStats&quot;: {&quot;editor&quot;: &quot;boolean&quot;, &quot;default&quot;: true, &quot;tsType&quot;: &quot;boolean&quot;, &quot;section&quot;: &quot;Sections&quot;},
+  &quot;showGuardrails&quot;: {&quot;editor&quot;: &quot;boolean&quot;, &quot;default&quot;: true, &quot;tsType&quot;: &quot;boolean&quot;, &quot;section&quot;: &quot;Sections&quot;},
+  &quot;showTiers&quot;: {&quot;editor&quot;: &quot;boolean&quot;, &quot;default&quot;: true, &quot;tsType&quot;: &quot;boolean&quot;, &quot;section&quot;: &quot;Sections&quot;}
+}">
+class Component extends DCLogic {
+  renderVals() {
+    return {
+      showStats: this.props.showStats ?? true,
+      showGuardrails: this.props.showGuardrails ?? true,
+      showTiers: this.props.showTiers ?? true,
+    };
+  }
+}
+</script>
+</body>
+</html>
